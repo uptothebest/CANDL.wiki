@@ -3,7 +3,7 @@
 Dohyun Kim<br>
 2019년 1월 31일
 
-Vector 파일 형태로 저장하기 <br>
+# Vector 파일 형태로 저장하기 <br>
 --------------------------------
 
 1.  Histogram 그리기
@@ -36,7 +36,8 @@ getwd()  ### 저장된 위치 확인
 
     ## [1] "F:/Users/Kimdohyun/Dropbox/Dropbox/kaist/lab/presentation/Alumnus_workshop"
 --------------------------------
-<br><br><br> \#\# Confidential interval이 있는 figure 그리기
+<br><br><br> \#\
+# Confidential interval이 있는 figure 그리기
 
 mean (or median) 과 sd (or S.E) 값이 있어서 <br> 아래와 같은 데이터 프레임이 있다고 가정하면 <br>
 
